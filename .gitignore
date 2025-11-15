@@ -1,0 +1,141 @@
+.# Python.gitignore for gait_analysis_project
+# See https://www.toptal.com/developers/gitignore/api/python,windows,visualstudiocode
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# Translations
+*.mo
+*.pot
+
+# Flask instance folder
+instance/
+.webassets-cache
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# virtualenv
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# VS Code settings
+.vscode/
+
+# JetBrains IDEs
+.idea/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# Python bytecode
+*.pyc
+
+# Logs and databases
+*.log
+*.sql
+*.sqlite
+
+# Model artifacts and checkpoints (do not track large model files)
+*.h5
+*.hdf5
+*.pb
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.joblib
+model/
+models/
+checkpoints/
+logs/
+
+# Uploaded user files (ignore uploaded content)
+uploads/
+
+# OneDrive / sync artifacts
+*.lnk
+
+# Test / cache / build
+.pytest_cache/
+.mypy_cache/
+__pypackages__/
+pip-wheel-metadata/
+build/
+dist/
+
+# Dataset files and folders (ignore large/raw datasets)
+# Ignore class-folder dataset directory and any CSVs placed in model_training
+model_training/Dataset/
+model_training/*.csv
+
+# Video files and folders (ignore all large video media produced or uploaded)
+# Ignore processed videos in static/ and any video files anywhere in the repo
+static/*.mp4
+static/**/*.mp4
+**/*.mp4
+**/*.avi
+**/*.mov
+**/*.mkv
+**/*.webm
